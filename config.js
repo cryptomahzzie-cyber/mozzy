@@ -99,6 +99,7 @@ window.SITE = {
       kind: "Prop firm",
       url: "https://fundingpips.com",
       code: "ZST61RK8",
+      offer: "20% off your first account",
       description:
         "Pass the challenge, then trade their capital. A solid first prop firm.",
       cta: "Visit FundingPips",
@@ -110,6 +111,7 @@ window.SITE = {
       kind: "Prop firm",
       url: "https://fundednext.com",
       code: "REFZ8KG47",
+      offer: "5% off with my code",
       description:
         "Plenty of challenge types, so you can pick the pace that suits you.",
       cta: "Visit FundedNext",
