@@ -39,7 +39,6 @@ window.SITE = {
     { platform: "facebook", label: "Facebook page", handle: "facebook.com/mahzzie", type: "link", url: "https://www.facebook.com/mahzzie" },
     { platform: "telegram", label: "Telegram", handle: "@mahzzie", type: "link", url: "https://t.me/mahzzie" },
     { platform: "discord", label: "Discord", handle: "@mahzzie", type: "link", url: "https://discord.com/users/679678650492387359" },
-    { platform: "phone", label: "Mobile", handle: "0991 381 0547", type: "copy", value: "09913810547" },
   ],
 
   // Business enquiries line in the footer.
@@ -109,9 +108,9 @@ window.SITE = {
       id: "fundednext",
       name: "FundedNext",
       kind: "Prop firm",
-      url: "https://fundednext.com",
-      code: "REFZ8KG47",
-      offer: "5% off with my code",
+      url: "https://fundednext.com/?fpr=MOZZY",
+      code: "MOZZY",
+      offer: "7% off with my code",
       description:
         "Plenty of challenge types, so you can pick the pace that suits you.",
       cta: "Visit FundedNext",
@@ -171,29 +170,58 @@ window.SITE = {
     },
   ],
 
-  // Certificates, grouped by prop firm. Tap a stack to flip through it.
+  // Certificates, one dropdown per prop firm: challenge phases first, then payouts.
   certificates: {
     title: "Along the way",
     groups: [
       {
         firm: "FundingPips",
         logo: "img/logos/fundingpips.png",
-        summary: "Phase 1 and Phase 2 passed",
-        items: [
-          { src: "img/certs/fp-phase-2.jpg", label: "Phase 2", alt: "FundingPips Phase Two evaluation certificate" },
-          { src: "img/certs/fp-phase-1.jpg", label: "Phase 1", alt: "FundingPips Phase One evaluation certificate" },
+        summary: "2 phases passed · 1 payout",
+        sections: [
+          {
+            part: "Phases",
+            summary: "Phase 1 and Phase 2 passed",
+            items: [
+              { src: "img/certs/fp-phase-1.jpg", label: "Phase 1 · Nov 12, 2026", alt: "FundingPips Phase One evaluation certificate, Nov 12, 2026" },
+              { src: "img/certs/fp-phase-2.jpg", label: "Phase 2 · Nov 13, 2026", alt: "FundingPips Phase Two evaluation certificate, Nov 13, 2026" },
+            ],
+          },
+          {
+            part: "Payouts",
+            summary: "First payout: $552.88",
+            items: [
+              { src: "img/certs/fp-payout-1.jpg", label: "$552.88 · Nov 26, 2026", alt: "FundingPips performance reward certificate for $552.88 on a $10,000 account, Nov 26, 2026" },
+            ],
+          },
         ],
       },
       {
         firm: "FundedNext",
         logo: "img/logos/fundednext.png",
-        summary: "Elite Trader, Crown Trader, performance reward",
-        items: [
-          { src: "img/certs/fn-elite-sep.jpg", label: "Elite Trader", alt: "FundedNext Elite Trader certificate for MAHZZIE" },
-          { src: "img/certs/fn-performance-reward.jpg", label: "Performance reward", alt: "FundedNext lifetime performance reward certificate for MAHZZIE" },
-          { src: "img/certs/fn-crown-trader.jpg", label: "Crown Trader", alt: "FundedNext Crown Trader certificate for MAHZZIE" },
-          { src: "img/certs/fn-elite-apr.jpg", label: "Elite Trader", alt: "FundedNext Elite Trader certificate for MAHZZIE" },
-          { src: "img/certs/fn-elite-mar.jpg", label: "Elite Trader", alt: "FundedNext Elite Trader certificate for MAHZZIE" },
+        summary: "4 phase certificates · 4 payouts",
+        sections: [
+          {
+            part: "Phases",
+            summary: "Elite Trader three times, Crown Trader",
+            items: [
+              { src: "img/certs/fn-elite-mar.jpg", label: "Elite Trader · Mar 23, 2026", alt: "FundedNext Elite Trader certificate for MAHZZIE, Mar 23, 2026" },
+              { src: "img/certs/fn-elite-apr.jpg", label: "Elite Trader · Apr 22, 2026", alt: "FundedNext Elite Trader certificate for MAHZZIE, Apr 22, 2026" },
+              { src: "img/certs/fn-crown-trader.jpg", label: "Crown Trader · Jun 29, 2026", alt: "FundedNext Crown Trader certificate for MAHZZIE, Jun 29, 2026" },
+              { src: "img/certs/fn-elite-sep.jpg", label: "Elite Trader · Sep 18, 2026", alt: "FundedNext Elite Trader certificate for MAHZZIE, Sep 18, 2026" },
+            ],
+          },
+          {
+            part: "Payouts",
+            summary: "Four payouts, $654.79 in total",
+            items: [
+              { src: "img/certs/fn-payout-jun29.jpg", label: "$73.97 · Jun 29, 2026", alt: "FundedNext performance reward certificate for $73.97, Jun 29, 2026" },
+              { src: "img/certs/fn-payout-jul16.jpg", label: "$162.51 · Jul 16, 2026", alt: "FundedNext performance reward certificate for $162.51, Jul 16, 2026" },
+              { src: "img/certs/fn-payout-jul30.jpg", label: "$209.19 · Jul 30, 2026", alt: "FundedNext performance reward certificate for $209.19, Jul 30, 2026" },
+              { src: "img/certs/fn-performance-reward.jpg", label: "Lifetime $445.67 · Jul 30, 2026", alt: "FundedNext lifetime performance reward certificate for $445.67, Jul 30, 2026" },
+              { src: "img/certs/fn-payout-aug15.jpg", label: "$209.12 · Aug 15, 2026", alt: "FundedNext performance reward certificate for $209.12, Aug 15, 2026" },
+            ],
+          },
         ],
       },
     ],
