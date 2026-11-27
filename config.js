@@ -96,7 +96,7 @@ window.SITE = {
       id: "fundingpips",
       name: "FundingPips",
       kind: "Prop firm",
-      url: "https://fundingpips.com",
+      url: "https://app.fundingpips.com/register?referral_code=U5QV58WT",
       code: "ZST61RK8",
       offer: "20% off your first account",
       description:
